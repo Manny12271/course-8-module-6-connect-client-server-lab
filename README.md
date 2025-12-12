@@ -1,81 +1,32 @@
-# Lab: Building a Front-to-Back Event Catalog
+# Event Catalog App
 
-## Learning Goals
+This project is a simple full-stack app that connects a Flask backend to a static frontend using JavaScript fetch requests. Users can view a list of events and add new ones through a form.
 
-- Serve a homepage using Flask
-- Create API routes that return and accept JSON
-- Handle GET and POST requests on the back end
-- Connect a Flask back end to a static front end
-- Pass all provided back end tests
+## Features
+- Flask API with GET and POST routes
+- Events stored in a Python list
+- Frontend fetches data from the backend
+- New events show up on the page without reloading
+- All backend tests pass
 
----
-
-## Setup Instructions
-
-### 1. Clone the Repository
-
-```bash
-git clone <repo-url>
-cd course-8-module-6-connect-client-server-lab
-```
-
-### 2. Create Your Environment
-
-**Using Pipenv:**
-```bash
-pipenv install
-pipenv shell
-```
-
----
+## Tech Used
+- Python
+- Flask
+- Flask-CORS
+- HTML, CSS, JavaScript
+- Pytest
 
 ## Running the App
 
+Start the backend server:
 ```bash
 python server.py
-```
-
-Then open `client/index.html` in your browser to view the frontend.
-
----
-
-## Running the Tests
-
-To check your work, run:
-
-```bash
+Open the frontend:
+client/index.html
+API Routes
+GET / – returns a welcome message
+GET /events – returns all events
+POST /events – adds a new event (requires a title)
+Running Tests
 pytest
-```
-
-All tests must pass to complete the lab.
-
----
-
-## Your Tasks
-
-- [ ] Implement the `/` route to return a welcome message in JSON
-- [ ] Implement a `GET /events` route that returns all event data
-- [ ] Implement a `POST /events` route that accepts a new event and returns it with status 201
-- [ ] Return a `400 Bad Request` if required data is missing in a POST
-
----
-
-## File Structure
-
-```
-.
-├── client/
-│   ├── index.html
-│   ├── styles.css
-│   └── script.js
-├── server.py
-├── tests/
-│   └── test_app.py
-├── Pipfile
-├── Pipfile.lock
-├── README.md
-```
-
----
-
-Good luck! 🚀
+All tests should pass.
